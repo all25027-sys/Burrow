@@ -17,7 +17,7 @@ body {
     align-items: center;
     justify-content: center;
     background-image: 
-        url("/Burrowpage/Interlocking\ Cardboard\ Box\ Mosaic.png");
+        url("../Burrowpage/Interlocking/ Cardboard/ Box/ Mosaic.png");
     background-color: #14100d;
     background-repeat: no-repeat;
     background-position: center;
@@ -36,7 +36,7 @@ body {
     align-items: center;
     justify-content: center;
     background-image: 
-        url("/Burrowpage/Interlocking\ Cardboard\ Box\ Mosaic.png");
+        url("../Burrowpage/Interlocking/ Cardboard/ Box/ Mosaic.png");
     background-color: #14100d;
     background-repeat: no-repeat;
     background-position: center;
@@ -51,7 +51,7 @@ body {
     align-items: center;
     justify-content: center;
     background-image: 
-        url("/Burrowpage/Interlocking\ Cardboard\ Box\ Mosaic.png");
+        url("../Burrowpage/Interlocking/ Cardboard/ Box/ Mosaic.png");
     background-color: #14100d;
     background-repeat: no-repeat;
     background-position: center;
@@ -66,7 +66,7 @@ body {
     align-items: center;
     justify-content: center;
     background-image: 
-        url("/Burrowpage/Interlocking\ Cardboard\ Box\ Mosaic.png");
+        url("../Burrowpage/Interlocking/ Cardboard/ Box/ Mosaic.png");
     background-color: #14100d;
     background-repeat: no-repeat;
     background-position: center;
@@ -152,7 +152,7 @@ body {
 }
 
 #sennight:hover{
-    content: url("/Burrowpage/Highlight/Glowing\ SKC\ VHS\ “Senior\ Night”\ Cassette-2.png");
+    content: url("../Burrowpage/Highlight/Glowing/ SKC/ VHS/ “Senior/ Night”/ Cassette-2.png");
 }
 
 #skipper {
@@ -164,7 +164,7 @@ body {
 }
 
 #skipper:hover {
-    content: url("/Burrowpage/Highlight/White-Outlined\ SKC\ Itty-Bitty\ Skipper\ VHS-3.png");
+    content: url("../Burrowpage/Highlight/White-Outlined/ SKC/ Itty-Bitty/ Skipper/ VHS-3.png");
 }
 
 #office {
@@ -176,7 +176,7 @@ body {
 }
 
 #office:hover{
-    content: url("/Burrowpage/Highlight/Glowing\ SKC\ VHS\ Tape_\ The\ Office\ Reenactment-1.png");
+    content: url("../Burrowpage/Highlight/Glowing/ SKC/ VHS/ Tape_/ The/ Office/ Reenactment-1.png");
 }
 #spittakes {
     grid-row: 2/3;
@@ -187,7 +187,7 @@ body {
 }
 
 #spittakes:hover {
-    content: url("/Burrowpage/Highlight/Glowing\ White-Outlined\ SKC\ VHS\ Tape-4.png");
+    content: url("../Burrowpage/Highlight/Glowing/ White-Outlined/ SKC/ VHS/ Tape-4.png");
 }
 
 
