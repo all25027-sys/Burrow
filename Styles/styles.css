@@ -151,7 +151,7 @@ body {
     object-fit: contain;
 }
 
-#sennight:hover{
+#sennight:hover {
     content: url("../Burrowpage/Highlight/sennight.png");
 }
 
@@ -175,9 +175,10 @@ body {
     object-fit: contain;
 }
 
-#office:hover{
+#office:hover {
     content: url("../Burrowpage/Highlight/office.png");
 }
+
 #spittakes {
     grid-row: 2/3;
     grid-column: 2/3;
@@ -187,7 +188,7 @@ body {
 }
 
 #spittakes:hover {
-    content: url("../Burrowpage/Highlight/office.png");
+    content: url("../Burrowpage/Highlight/spit.png");
 }
 
 
