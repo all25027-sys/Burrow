@@ -152,7 +152,7 @@ body {
 }
 
 #sennight:hover{
-    content: url("../Burrowpage/Highlight/Glowing SKC VHS “Senior Night” Cassette-2.png");
+    content: url("../Burrowpage/Highlight/sennight.png");
 }
 
 #skipper {
@@ -164,7 +164,7 @@ body {
 }
 
 #skipper:hover {
-    content: url("../Burrowpage/Highlight/White-Outlined SKC Itty-Bitty Skipper VHS-3.png");
+    content: url("../Burrowpage/Highlight/skip.png");
 }
 
 #office {
@@ -176,7 +176,7 @@ body {
 }
 
 #office:hover{
-    content: url("../Burrowpage/Highlight/Glowing SKC VHS Tape_ The Office Reenactment-1.png");
+    content: url("../Burrowpage/Highlight/office.png");
 }
 #spittakes {
     grid-row: 2/3;
@@ -187,7 +187,7 @@ body {
 }
 
 #spittakes:hover {
-    content: url("../Burrowpage/Highlight/Glowing White-Outlined SKC VHS Tape-4.png");
+    content: url("../Burrowpage/Highlight/office.png");
 }
 
 
