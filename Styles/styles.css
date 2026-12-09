@@ -1,0 +1,328 @@
+@import url('https://fonts.googleapis.com/css2?family=Fascinate&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Coiny&family=Fascinate&display=swap');
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    overflow: hidden;
+}
+
+#Homepage {
+    position:relative;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: 
+        url("/Burrowpage/Interlocking\ Cardboard\ Box\ Mosaic.png");
+    background-color: #14100d;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+#photopage #inner {
+    position: relative;
+}
+
+#photopage {
+    position:relative;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: 
+        url("/Burrowpage/Interlocking\ Cardboard\ Box\ Mosaic.png");
+    background-color: #14100d;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+#videopage {
+    position:relative;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: 
+        url("/Burrowpage/Interlocking\ Cardboard\ Box\ Mosaic.png");
+    background-color: #14100d;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+#contactpage {
+    position:relative;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: 
+        url("/Burrowpage/Interlocking\ Cardboard\ Box\ Mosaic.png");
+    background-color: #14100d;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+#scrapbook {
+    position: absolute;
+    top: 52%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 75%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+}
+
+#scrapbook img {
+    height: 100%;
+    width: auto;
+    display: block;
+}
+
+#photocontainer {
+    position: absolute;
+    inset: 10% 10%;
+    z-index: 3;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 40px;
+}
+
+#photocontainer img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+#videopage #inner {
+    position: relative;
+}
+
+#box {
+    position: absolute;
+    top: 52%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+}
+
+#box #openbox {
+    height: 100%;
+    width: auto;
+    display: block;
+}
+
+#videocontainer {
+    position: absolute;
+    inset: 25%;
+    padding-top: 50px;
+    padding-right: 20px;
+    z-index: 3;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+
+#sennight {
+    grid-row: 1/2;
+    grid-column: 1/2;
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
+#sennight:hover{
+    content: url("/Burrowpage/Highlight/Glowing\ SKC\ VHS\ “Senior\ Night”\ Cassette-2.png");
+}
+
+#skipper {
+    grid-row: 2/3;
+    grid-column: 1/2;
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
+#skipper:hover {
+    content: url("/Burrowpage/Highlight/White-Outlined\ SKC\ Itty-Bitty\ Skipper\ VHS-3.png");
+}
+
+#office {
+    grid-row: 1/2;
+    grid-column: 2/3;
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
+#office:hover{
+    content: url("/Burrowpage/Highlight/Glowing\ SKC\ VHS\ Tape_\ The\ Office\ Reenactment-1.png");
+}
+#spittakes {
+    grid-row: 2/3;
+    grid-column: 2/3;
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
+#spittakes:hover {
+    content: url("/Burrowpage/Highlight/Glowing\ White-Outlined\ SKC\ VHS\ Tape-4.png");
+}
+
+
+#photo1 {
+    grid-row: 1/2;
+    grid-column: 1/2;
+    height: 100px;
+    width: auto;
+}
+
+#photo2 {
+    grid-row: 1/2;
+    grid-column: 2/3;
+    height: 100px;
+    width: auto;
+}
+
+#photo3 {
+    grid-row: 1/2;
+    grid-column: 3/4;
+    height: 100px;
+    width: auto;
+}
+
+#photo4 {
+    grid-row: 1/2;
+    grid-column: 4/5;
+    height: 100px;
+    width: auto;
+}
+
+#photo5 {
+    grid-row: 2/3;
+    grid-column: 1/2;
+    height: auto;
+    width: auto;
+}
+
+#photo6 {
+    grid-row: 2/3;
+    grid-column: 2/3;
+    height: auto;
+    width: auto;
+}
+
+#photo7 {
+    grid-row: 2/3;
+    grid-column: 3/4;
+    height: auto;
+    width: auto;
+}
+
+#photo8 {
+    grid-row: 2/3;
+    grid-column: 4/5;
+    height: 100px;
+    width: auto;
+}
+
+.frontimg {
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+}
+
+#outer {
+  position: relative;
+  padding: 10px;
+  background-color: #533120;
+  background-image:
+    linear-gradient(to bottom, #713c1b, transparent 10px),
+    linear-gradient(to top,    #713c1b, transparent 10px),
+    linear-gradient(to right,  #713c1b, transparent 10px),
+    linear-gradient(to left,   #713c1b, transparent 10px);
+}
+
+#inner {
+  background: #ffffff;
+  padding: 0px;
+}
+
+nav {
+    display: grid;
+    opacity: 85%;
+    position: absolute;
+    top: 0px;
+    width: 100%;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+    z-index: 3;
+    background-color: #14100d;
+    padding: 10px;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+nav a {
+    padding-top: 20px;
+    text-decoration: none;
+    color:#c19a6c;
+    font-family: "Coiny";
+    font-size: larger;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+
+}
+
+.logo, h1 {
+    display: block;
+    font-family: 'Fascinate';
+    color: #c19a6c;
+    position: absolute;
+    z-index: 3;
+    left: 9%;
+}
+
+
+.logo {
+    top: 13%;
+    width: 20%;
+    height: auto;
+    display: block;
+}
+
+#photo:hover {
+    background-color: #29221c;
+}
+
+#videos:hover {
+    background-color: #29221c;
+}
+
+#contact:hover {
+    background-color: #29221c;
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Styles/styles.css">
+</head>
+<body id="Homepage">
+    <nav>
+        <a href="/Subpages/photos.html" data-hover-src="\Burrowpage\Highlight\GlowingScrapbookintheAttic-2.png">Photos</a>
+        <a href="/Subpages/videos.html" data-hover-src="\Burrowpage\Highlight\GlowingBoxinaRusticAttic-1.png">Videos</a>
+        <a href="/Subpages/contact.html" data-hover-src="\Burrowpage\Highlight\GlowingRotaryPhoneinAttic-3.png">Contact</a>
+    </nav>
+    <img class="logo" src="/Burrowpage/Welcome to Burrow Box Logo.png">
+    <div id="outer">
+        <div id="inner">
+            <img
+                class="frontimg"
+                src="/Burrowpage/Attic Chest with Cardboard Box.png"
+                data-default-src="/Burrowpage/Attic Chest with Cardboard Box.png"
+                alt="Attic scene"
+            >
+        </div>
+    </div>
+
+    <script>
+        const frontImg = document.querySelector(".frontimg");
+        const defaultSrc = frontImg.dataset.defaultSrc || frontImg.getAttribute("src");
+        const navLinks = document.querySelectorAll("nav a[data-hover-src]");
+
+        // Preload glowing images so hovering feels instant
+        navLinks.forEach((link) => {
+            const preload = new Image();
+            preload.src = link.dataset.hoverSrc;
+
+            const showHighlight = () => {
+                frontImg.src = link.dataset.hoverSrc;
+            };
+
+            const resetImage = () => {
+                frontImg.src = defaultSrc;
+            };
+
+            link.addEventListener("mouseenter", showHighlight);
+            link.addEventListener("mouseleave", resetImage);
+            link.addEventListener("focus", showHighlight);
+            link.addEventListener("blur", resetImage);
+        });
+    </script>
+
+</body>
+</html>
